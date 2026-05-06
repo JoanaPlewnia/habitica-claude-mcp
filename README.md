@@ -12,6 +12,29 @@ A local MCP server that connects Claude to your [Habitica](https://habitica.com)
 
 ## Setup
 
+### Quick setup (Claude Code)
+
+If you use the [Claude Code CLI](https://claude.com/claude-code), the bundled
+script handles dependencies and MCP registration in one shot:
+
+```bash
+cp config.ini.example config.ini   # then edit and fill in your credentials
+./setup.sh                          # creates .venv, installs deps, registers with Claude Code
+```
+
+Pass `local` to register only for this project, or `--no-claude` to install
+deps without touching Claude config:
+
+```bash
+./setup.sh local
+./setup.sh --no-claude
+```
+
+After running, restart Claude Code (or run `/mcp` inside it) to load the
+`habitica_*` tools.
+
+The manual steps below are for Claude Desktop or other MCP clients.
+
 ### 1. Get your Habitica credentials
 
 1. Log in to [habitica.com](https://habitica.com)
