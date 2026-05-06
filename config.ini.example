@@ -1,0 +1,11 @@
+[habitica]
+# Your Habitica User ID — found at habitica.com > Settings > API
+user_id = YOUR-USER-ID-HERE
+
+# Your Habitica API Token — found at habitica.com > Settings > API
+# Treat this like a password — never commit it to git!
+api_token = YOUR-API-TOKEN-HERE
+
+# Optional: a name for this client, shown in Habitica's API logs.
+# Format recommended by Habitica: "AppName:AuthorUsername"
+client_id = habitica-mcp:your-username
